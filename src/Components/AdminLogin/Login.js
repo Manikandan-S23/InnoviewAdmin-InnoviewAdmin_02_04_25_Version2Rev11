@@ -184,7 +184,11 @@ function AdminLogin() {
           </div> */}
         </div>
       </div>
+      <p style={{ textAlign: "center" }}>
+        Version: v3, date: 20-08-2025, time:6.00pm
+      </p>
     </div>
+
     // <div className="admin-login-wrapper">
     //   <div className="admin-login-container">
     //     <div className="login-illustration">
