@@ -1,0 +1,16 @@
+.admin-dashboard-wrapper{
+    display: flex
+    ;
+        flex-direction: row;
+        gap: 9px; 
+       
+}
+.side-bar-wrapper-admin-dashboard{
+    display: flex;
+    height: 92vh;
+}
+.admin-piechart{
+    display: flex;
+    justify-content: center;
+    padding: 20px 0px;
+}

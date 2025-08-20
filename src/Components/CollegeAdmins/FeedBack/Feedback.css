@@ -1,0 +1,36 @@
+.admin-info-wrapper{
+border: 1px solid lightgray;
+border-radius: 10px;
+margin: 20px;
+/* width: 40%; */
+padding: 20px;
+}
+.feedback-wrapper{
+    /* display: flex;
+    justify-content: space-around;
+    flex-direction:row ; */
+    padding-top: 40px;
+}
+.header-info-title{
+    font-size: x-large;
+    font-weight: 500;
+}
+.table-tabs{
+    margin: 20px;
+/* width: 40%; */
+padding: 20px;
+}
+.table-contents{
+    display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        border: 1px solid lightgray;
+        padding: 20px;
+        border-radius: 10px;
+}
+.table-title{
+    cursor: pointer;
+    font-size: larger;
+    text-transform: uppercase;
+    font-weight: 500;
+}

@@ -1,0 +1,42 @@
+.table-header {
+    background-color: #1976d2;
+    color: white;
+    text-align: center;
+  }
+  
+  .table-row:hover {
+    background-color: #f5f5f5;
+  }
+  
+  .table-cell {
+    text-align: center;
+  }
+  
+  .details-cell {
+    color: #1976d2;
+    cursor: pointer;
+  }
+  .admin-dashboard-conent-wrapper{
+    width: 100%;
+    height: 81vh;
+    /* overflow-y: scroll; */
+    margin-right: 1rem;
+    margin-left: 1rem
+
+}
+.upload-resume-popup{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding:20px;
+}
+.header-candidate{
+  font-size: larger;
+    font-weight: 400;
+}
+
+.admin-dashboard-content-wrapper{
+  height: 90vh;
+    padding-top: 3rem;
+}

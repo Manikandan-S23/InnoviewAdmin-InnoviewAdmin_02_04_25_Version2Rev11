@@ -1,0 +1,212 @@
+.recruiters-form-tab{
+  display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+.image-wrapper{
+  width: 50%;
+}
+.step2-button {
+  width: fit-content;
+}
+.image-signup{
+  width: 100%;
+}
+.recruiters-form-wrapper{
+  border: 1px solid lightgray;
+  border-radius: 20px;
+  padding: 30px 0px;
+}
+.recruiter-signup-container{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+.signup-recruitment-label{
+  font-weight: 600;
+    font-size: 16px;
+}
+.admin-signup{
+text-align: center;
+font-size: xx-large;
+text-transform: uppercase;
+font-weight: 500;
+}
+.signup-recruitment-input{
+    border: 1px solid lightgray;
+    width: 100%;
+    height: 3.5rem;
+    padding-left: 10px;
+    border-radius: 10px;
+}
+.password-input-wrapper {
+    position: relative;
+  }
+  .checkbox-group{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .choose-form-type{
+    display: flex;
+    justify-content: center;
+    padding-bottom: 15px;
+  }
+  
+  .toggle-password {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    color: gray;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-size: 14px;
+    color: #333; /* Customize as needed */
+  }
+.button-section > button{
+    font-size: 16px;
+    border-radius: 10px;
+}
+.signup-remember{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    align-items: baseline;
+    padding: 10px 0px;
+}
+
+.signup-user-image{
+  width: 50%;
+}
+
+.signup-type-image{
+  width: 100%;
+}
+.text-muted{
+  color: gray;
+    font-size: 13px;
+}
+.create-new-account-container{
+    text-align: center;
+    font-size: 14px;
+    padding: 13px;
+}
+.back-button{
+    background: grey;
+}
+.recruiter-signup-side{
+  width: 100%;
+}
+.signup-recruitment-textarea{
+    border: 1px solid gray;
+    border-radius: 10px;
+    width: 100%;
+    padding: 5px;
+}
+.error-message {
+    color: red; /* Set the font color to red or your desired color */
+    font-size: 14px; /* Adjust font size */
+    margin-top: 5px; /* Add space above/below the error message */
+    /* font-weight: 500 */
+  }
+  .button-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 33px;
+  }
+  .next-button{
+    width: 17rem;
+  }
+  .signup-form {
+    display: flex;
+    width: 50rem;
+    align-items: center;
+    flex-direction: column;
+    gap: 11px;
+}
+  .step2-button{
+    width: 17rem;
+    font-size: 14px;
+    border-radius: 10px;
+  }
+  .step2-button-section{
+    display: flex;
+    justify-content: space-around;
+    padding-top: 12px;
+  }
+
+  .step2-back-button{
+
+    background-color: lightgray;
+    color: black;
+  }
+ 
+  .stepper-wrapper{
+    position: relative;
+    padding-bottom: 40px;
+    z-index: -1;
+  }
+  .signup-form-section{
+    border: 1px solid lightgray;
+    padding: 50px;
+    margin-top: 10px;
+    border-radius: 30px;
+  }
+  .signup-opt-container{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: center;
+  }
+  .signup-opt-wrapper{
+    background-color: white;
+    width: 19rem;
+    border: 1px solid lightgray;
+    display: flex;
+    height: 24rem;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 27px;
+    padding: 10px;
+    border-radius: 16px;
+  }
+.choose-login-wrapper{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+.choose-signup-type{
+  display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+.choose-signup-title{
+  font-size: 28px;
+  color: blue;
+}
+.signup-type, .choose-signup-sub-title{
+  font-size: 18px;
+}
+
+.signup-type{
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+}
+.signup-title{
+  border-bottom:2px solid lightgray ;
+  padding-bottom: 10px;
+  cursor: pointer;
+
+}
+.form-group{
+  width: 30rem;
+}

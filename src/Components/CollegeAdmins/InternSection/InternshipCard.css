@@ -1,0 +1,14 @@
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+  }
+  
+  .internship-card {
+    width: 300px; /* Set a fixed width */
+    height: auto; /* Auto height to ensure responsive card height */
+    margin: 16px;
+    padding: 16px;
+  }
+  
